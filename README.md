@@ -54,6 +54,15 @@ The package provides two products:
 
 Depend on `MKLoRaWANPBSwiftSDK` if you only need the SDK layer.
 
+```swift
+.target(
+    name: "YourApp",
+    dependencies: [
+        .product(name: "MKLoRaWANPBSwiftSDK", package: "MKLoRaWANPBSwift")
+    ]
+)
+```
+
 Then import the module:
 
 ```swift
